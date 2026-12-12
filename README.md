@@ -19,6 +19,7 @@ A curated list of **Open Source Intelligence (OSINT)** tools for researchers, et
 |------|-------------|------|
 | [Sherlock](https://github.com/sherlock-project/sherlock) | Find usernames across many social networks | https://github.com/sherlock-project/sherlock |
 | [Namechk](https://namechk.com/) | Check username availability | https://namechk.com/ |
+| [UserSearch.com](https://usersearch.com/) | Username, email and phone research with integrated premium data; some username searches are free, while full access requires an account and premium data is paid. | https://usersearch.com/ |
 
 ---
 
